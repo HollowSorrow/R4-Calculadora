@@ -1,0 +1,117 @@
+/* ===== Estilos generales ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ===== Contenedor principal de la calculadora ===== */
+#calculadora {
+  background-color: #333333;
+  border: 2px solid #222222;
+  border-radius: 8px;
+  padding: 20px;
+  width: 280px;
+}
+
+/* ===== Título ===== */
+h1 {
+  color: #ffffff;
+  font-size: 16px;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+/* ===== Pantalla ===== */
+#pantalla {
+  margin-bottom: 12px;
+}
+
+#display {
+  width: 100%;
+  background-color: #1a1a1a;
+  color: #00ff00;
+  font-size: 24px;
+  font-family: "Courier New", monospace;
+  text-align: right;
+  padding: 8px 10px;
+  border: 1px solid #555555;
+  border-radius: 4px;
+}
+
+/* ===== Cuadrícula de botones ===== */
+#botones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto;
+  gap: 6px;
+}
+
+/* ===== Estilos base de los botones ===== */
+button {
+  padding: 14px;
+  font-size: 16px;
+  border: 1px solid #555555;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ===== Botones numéricos ===== */
+.btn-numero {
+  background-color: #555555;
+  color: #ffffff;
+}
+
+.btn-numero:hover {
+  background-color: #666666;
+}
+
+/* ===== Botones de operación ===== */
+.btn-operacion {
+  background-color: #ff9500;
+  color: #ffffff;
+}
+
+.btn-operacion:hover {
+  background-color: #ffaa33;
+}
+
+/* ===== Botón limpiar ===== */
+.btn-limpiar {
+  background-color: #cc0000;
+  color: #ffffff;
+  grid-column: span 1;
+}
+
+.btn-limpiar:hover {
+  background-color: #ee0000;
+}
+
+/* ===== Botón resultado ===== */
+.btn-resultado {
+  background-color: #007bff;
+  color: #ffffff;
+}
+
+.btn-resultado:hover {
+  background-color: #3399ff;
+}
+
+/* ===== Botones que ocupan dos filas ===== */
+.fila-doble {
+  grid-row: span 2;
+}
+
+/* ===== Botón 0 que ocupa dos columnas ===== */
+.btn-cero {
+  grid-column: span 2;
+}
